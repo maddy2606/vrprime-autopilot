@@ -114,12 +114,54 @@
   "activationFails": 0,
   "ads": {
     "open": {
-      "stale": "2026-11-02T14:24:20.771Z"
+      "oob:DESCALER-1_Auto": "2026-12-01T03:06:40.294Z",
+      "oob:NEWCARPOLISH-1_Exact - Rusty": "2026-12-01T03:06:40.294Z",
+      "oob:NEWLIZARD_1_Phrase - Rusty": "2026-12-01T03:06:40.294Z",
+      "oob:Repellent_ROI": "2026-12-01T03:06:40.294Z",
+      "oob:ROI_HSS": "2026-12-01T03:06:40.294Z"
     },
-    "closedAt": {},
-    "events": []
+    "closedAt": {
+      "stale": "2026-12-01T03:06:40.294Z"
+    },
+    "events": [
+      {
+        "at": "2026-12-01T03:06:40.294Z",
+        "type": "out_of_budget",
+        "name": "ROI_HSS",
+        "budget": 2000,
+        "budgetType": "total"
+      },
+      {
+        "at": "2026-12-01T03:06:40.294Z",
+        "type": "out_of_budget",
+        "name": "Repellent_ROI",
+        "budget": 10697.04,
+        "budgetType": "total"
+      },
+      {
+        "at": "2026-12-01T03:06:40.294Z",
+        "type": "out_of_budget",
+        "name": "NEWLIZARD_1_Phrase - Rusty",
+        "budget": 1000,
+        "budgetType": "daily"
+      },
+      {
+        "at": "2026-12-01T03:06:40.294Z",
+        "type": "out_of_budget",
+        "name": "NEWCARPOLISH-1_Exact - Rusty",
+        "budget": 2000,
+        "budgetType": "daily"
+      },
+      {
+        "at": "2026-12-01T03:06:40.294Z",
+        "type": "out_of_budget",
+        "name": "DESCALER-1_Auto",
+        "budget": 1000,
+        "budgetType": "daily"
+      }
+    ]
   },
-  "lastRunAt": "2026-11-30T13:25:40.992Z",
+  "lastRunAt": "2026-12-01T03:06:40.294Z",
   "deactivations": {
     "undo-first-run-2026-11-02": {
       "at": "2026-11-02T14:30:51.362Z",
@@ -200,14 +242,14 @@
     }
   },
   "lastEmail": {
-    "at": "2026-11-02T14:44:04.420Z",
+    "at": "2026-12-01T03:06:40.294Z",
     "ok": true,
     "from": "vrprimeaman@gmail.com",
     "to": [
       "aman.stjames@gmail.com"
     ],
-    "subject": "✅ VRPRIME Autopilot: Gmail alerts are working",
-    "gmailReceipt": "250 2.0.0 OK  1793630645 af79cd13be357-94425ac6bddsm850248385a.37 - gsmtp"
+    "subject": "🔴 5 Flipkart campaigns out of budget",
+    "gmailReceipt": "250 2.0.0 OK  1796094401 a92af1059eb24-1b5566c1142sm79203453c88.2 - gsmtp"
   },
   "testEmailSent": "gmail-check-2"
 }
