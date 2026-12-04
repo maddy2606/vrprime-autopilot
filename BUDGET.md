@@ -1,8 +1,8 @@
 # VRPRIME · Flipkart Ads budget
 
-**⚠️ Ads data is old (last read 30 days ago). The Mac reader may be off.**
+**🔴 5 campaigns out of budget.**
 
-Page updated 1 Dec, 10:08 am (every 30 min). Ads data read 1 Nov, 10:39 am.
+Page updated 4 Dec, 9:03 am (every 30 min). Ads data read 1 Nov, 10:39 am.
 
 ## Ad wallet
 
