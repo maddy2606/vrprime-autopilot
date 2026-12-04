@@ -118,7 +118,8 @@
       "oob:NEWCARPOLISH-1_Exact - Rusty": "2026-12-01T03:06:40.294Z",
       "oob:NEWLIZARD_1_Phrase - Rusty": "2026-12-01T03:06:40.294Z",
       "oob:Repellent_ROI": "2026-12-01T03:06:40.294Z",
-      "oob:ROI_HSS": "2026-12-01T03:06:40.294Z"
+      "oob:ROI_HSS": "2026-12-01T03:06:40.294Z",
+      "stale": "2026-12-04T04:08:04.813Z"
     },
     "closedAt": {
       "stale": "2026-12-04T03:33:15.704Z"
@@ -161,7 +162,7 @@
       }
     ]
   },
-  "lastRunAt": "2026-12-04T03:33:15.704Z",
+  "lastRunAt": "2026-12-04T04:08:04.813Z",
   "deactivations": {
     "undo-first-run-2026-11-02": {
       "at": "2026-11-02T14:30:51.362Z",
