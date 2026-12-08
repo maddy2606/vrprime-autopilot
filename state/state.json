@@ -118,7 +118,8 @@
       "oob:NEWCARPOLISH-1_Exact - Rusty": "2026-12-01T03:06:40.294Z",
       "oob:NEWLIZARD_1_Phrase - Rusty": "2026-12-01T03:06:40.294Z",
       "oob:Repellent_ROI": "2026-12-01T03:06:40.294Z",
-      "oob:ROI_HSS": "2026-12-01T03:06:40.294Z"
+      "oob:ROI_HSS": "2026-12-01T03:06:40.294Z",
+      "stale": "2026-12-08T13:39:41.374Z"
     },
     "closedAt": {
       "stale": "2026-12-08T02:32:22.442Z"
@@ -161,7 +162,7 @@
       }
     ]
   },
-  "lastRunAt": "2026-12-08T02:56:30.206Z",
+  "lastRunAt": "2026-12-08T13:39:41.374Z",
   "deactivations": {
     "undo-first-run-2026-11-02": {
       "at": "2026-11-02T14:30:51.362Z",
@@ -242,14 +243,14 @@
     }
   },
   "lastEmail": {
-    "at": "2026-12-01T03:06:40.294Z",
+    "at": "2026-12-08T13:39:41.374Z",
     "ok": true,
     "from": "vrprimeaman@gmail.com",
     "to": [
       "aman.stjames@gmail.com"
     ],
-    "subject": "🔴 5 Flipkart campaigns out of budget",
-    "gmailReceipt": "250 2.0.0 OK  1796094401 a92af1059eb24-1b5566c1142sm79203453c88.2 - gsmtp"
+    "subject": "⚠️ Ads not being checked",
+    "gmailReceipt": "250 2.0.0 OK  1796737182 d9443c01a7336-2f1b78fac23sm69843985ad.18 - gsmtp"
   },
   "testEmailSent": "gmail-check-2"
 }
