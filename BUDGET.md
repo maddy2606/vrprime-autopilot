@@ -2,7 +2,7 @@
 
 **🔴 5 campaigns out of budget.**
 
-Page updated 8 Dec, 8:02 am (every 30 min). Ads data read 1 Nov, 10:39 am.
+Page updated 8 Dec, 8:26 am (every 30 min). Ads data read 1 Nov, 10:39 am.
 
 ## Ad wallet
 
