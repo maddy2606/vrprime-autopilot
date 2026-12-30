@@ -2,7 +2,7 @@
 
 **⚠️ Ads data is old (last read 59 days ago). The Mac reader may be off.**
 
-Page updated 30 Dec, 3:20 pm (every 30 min). Ads data read 1 Nov, 10:39 am.
+Page updated 30 Dec, 4:06 pm (every 30 min). Ads data read 1 Nov, 10:39 am.
 
 ## Ad wallet
 
