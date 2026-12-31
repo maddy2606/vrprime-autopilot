@@ -1,8 +1,8 @@
 # VRPRIME · Flipkart Ads budget
 
-**⚠️ Ads data is old (last read 59 days ago). The Mac reader may be off.**
+**⚠️ Ads data is old (last read 60 days ago). The Mac reader may be off.**
 
-Page updated 30 Dec, 4:06 pm (every 30 min). Ads data read 1 Nov, 10:39 am.
+Page updated 31 Dec, 3:19 pm (every 30 min). Ads data read 1 Nov, 10:39 am.
 
 ## Ad wallet
 
